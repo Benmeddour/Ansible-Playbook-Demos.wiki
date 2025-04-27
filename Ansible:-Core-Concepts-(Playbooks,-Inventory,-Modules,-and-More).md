@@ -5,20 +5,20 @@ Ansible automates the management of remote systems and controls their desired st
 
 As shown in the preceding figure, most Ansible environments have three main components:
 
-### 🖥️ Control Node
+### 1. Control Node
 **Where you run Ansible from.**
 
 * It's just a machine with Ansible installed.
 * You fire off commands like `ansible` and `ansible-playbook` from here.
  > ⚡ Heads-up: Windows can't be a control node.
 
-### 🛰️ Managed Nodes (Hosts)
+### 2. Managed Nodes (Hosts)
 **The machines you want to manage.**
 
 * Could be servers, cloud instances, network gear — whatever.
 * No need to install Ansible on them — it talks over `SSH` (Linux) or `WinRM` (Windows).
 
-### 🗂️ Inventory
+### 3. Inventory
 **Your list of hosts.**
 
 * Think of it as Ansible’s "address book."
@@ -32,6 +32,7 @@ web2.example.com
 [db]
 db1.example.com
 ```
+
 ## 📚 Other Core Components
 
 ### 📖 Playbooks
