@@ -31,12 +31,12 @@ In this documentation, we'll explore:
 
 ### 🔧 Versatility
 
-*   Works for:
-    ✔ Configuration Management
-    ✔ Application Deployment
-    ✔ Continuous Delivery (CD)
-    ✔ Security & Compliance
-    ✔ Orchestration
+*   Works for:  
+    ✔ Configuration Management  
+    ✔ Application Deployment  
+    ✔ Continuous Delivery (CD)  
+    ✔ Security & Compliance  
+    ✔ Orchestration  
 
 # Learn More
 
