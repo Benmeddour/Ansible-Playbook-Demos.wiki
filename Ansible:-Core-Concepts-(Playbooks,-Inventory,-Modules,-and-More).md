@@ -91,3 +91,8 @@ db1.example.com
 * **Modules** → The action tools
 * **Roles & Collections** → Organize and reuse stuff
 * **Handlers & Plugins** → Make things smarter and cleaner
+
+## Videos For Visual Learning
+* [Ansible in 100 Seconds](https://youtu.be/xRMPKQweySE)
+* [you need to learn Ansible RIGHT NOW!! (Linux Automation)](https://youtu.be/5hycyr-8EKs)
+
