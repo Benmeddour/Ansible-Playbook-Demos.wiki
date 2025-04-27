@@ -1,24 +1,3 @@
-## 🔗 Key Features
-
-- **Agentless Architecture**  
-  Uses `SSH` (Linux/Unix) or `WinRM` (Windows) to connect—no daemons or agents on managed nodes.  
-- **Declarative & Idempotent**  
-  Describe the desired state; playbooks can be run repeatedly with no unintended side‑effects.  
-- **YAML‑Based Playbooks**  
-  Human‑readable, version‑friendly, and easy to learn.  
-- **Extensive Module & Plugin Ecosystem**  
-  4,000+ built‑in modules, plus community‑ and vendor‑provided Collections (roles, modules, plugins).  
-- **Roles & Collections**  
-  Standard directory structures for reusable, shareable automation artifacts.  
-- **Ansible Vault**  
-  Encrypt secrets, variables, and entire files in your repository.  
-- **Push‑Based Orchestration**  
-  Control Node pushes changes to Managed Nodes; supports complex workflows and rolling updates.  
-- **Execution Environments**  
-  Containerized automation stacks for consistent runs across teams.  
-- **Community & Commercial Support**  
-  Active Ansible Galaxy community plus enterprise support via Red Hat Ansible Automation Platform.  
-
 ## 🚀 Installation
 
 ### Control Node Requirements
@@ -100,6 +79,27 @@ You should see:
    ```bash
    ansible-playbook -i hosts.ini site.yml
    ```  
+
+## 🔗 Key Features
+
+- **Agentless Architecture**  
+  Uses `SSH` (Linux/Unix) or `WinRM` (Windows) to connect—no daemons or agents on managed nodes.  
+- **Declarative & Idempotent**  
+  Describe the desired state; playbooks can be run repeatedly with no unintended side‑effects.  
+- **YAML‑Based Playbooks**  
+  Human‑readable, version‑friendly, and easy to learn.  
+- **Extensive Module & Plugin Ecosystem**  
+  4,000+ built‑in modules, plus community‑ and vendor‑provided Collections (roles, modules, plugins).  
+- **Roles & Collections**  
+  Standard directory structures for reusable, shareable automation artifacts.  
+- **Ansible Vault**  
+  Encrypt secrets, variables, and entire files in your repository.  
+- **Push‑Based Orchestration**  
+  Control Node pushes changes to Managed Nodes; supports complex workflows and rolling updates.  
+- **Execution Environments**  
+  Containerized automation stacks for consistent runs across teams.  
+- **Community & Commercial Support**  
+  Active Ansible Galaxy community plus enterprise support via Red Hat Ansible Automation Platform.  
 
 ## References
 **Official Website:**  
