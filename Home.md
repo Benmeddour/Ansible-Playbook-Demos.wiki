@@ -42,7 +42,6 @@ In this documentation, we'll explore:
 
 Explore these guides:
 
-1.  [Ansible: Core Concepts (Playbooks, Inventory, Modules, and More)](https://github.com/Benmeddour/Ansible-Playbook-Demos/wiki/Ansible:-Core-Concepts-(Playbooks,-Inventory,-Modules,-and-More)
-2.  [Why & When to Use Ansible?](link-to-use-cases-doc)
-3.  [Functionality & Use Cases](link-to-examples-doc)
-4.  [Key features and Installation]()
+1.  [Ansible: Core Concepts (Playbooks, Inventory, Modules, and More)](https://github.com/Benmeddour/Ansible-Playbook-Demos/wiki/Ansible:-Core-Concepts-(Playbooks,-Inventory,-Modules,-and-More))
+2.  [Why & When to Use Ansible?](https://github.com/Benmeddour/Ansible-Playbook-Demos/wiki/Why-&-When-to-Use-Ansible)
+4.  [Key features and Installation](https://github.com/Benmeddour/Ansible-Playbook-Demos/wiki/Key-features-and-Installation)
