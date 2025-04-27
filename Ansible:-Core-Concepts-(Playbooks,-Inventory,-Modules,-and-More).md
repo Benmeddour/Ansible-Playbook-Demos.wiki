@@ -1,4 +1,4 @@
-## Getting started with Ansible
+## 🚀 Getting started with Ansible
 Ansible automates the management of remote systems and controls their desired state.
 
 ![ansible_inv_start](https://docs.ansible.com/ansible/latest/_images/ansible_inv_start.svg)
@@ -10,13 +10,13 @@ As shown in the preceding figure, most Ansible environments have three main comp
 
 * It's just a machine with Ansible installed.
 * You fire off commands like `ansible` and `ansible-playbook` from here.
- > FYI: Windows can't be a control node.
+ > ⚡ Heads-up: Windows can't be a control node.
 
 ### 🛰️ Managed Nodes (Hosts)
 **The machines you want to manage.**
 
 * Could be servers, cloud instances, network gear — whatever.
-* No need to install Ansible on them — it talks over SSH (Linux) or WinRM (Windows).
+* No need to install Ansible on them — it talks over `SSH` (Linux) or `WinRM` (Windows).
 
 ### 🗂️ Inventory
 **Your list of hosts.**
@@ -32,7 +32,7 @@ web2.example.com
 [db]
 db1.example.com
 ```
-## Other Component
+## 📚 Other Core Components
 
 ### 📖 Playbooks
 **The "what to do" files, written in YAML.**
@@ -81,7 +81,7 @@ db1.example.com
 * Keeps everything organized and reusable.
 * Perfect for bigger projects or sharing automation magic.
 
-## 🚀 Quick Recap
+## 🎯 Quick Recap
 
 * **Control Node** → Runs Ansible
 * **Managed Nodes** → The systems you manage
